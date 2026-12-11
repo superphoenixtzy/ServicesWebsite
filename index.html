@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DikxaVirusz | Jasa Pembuatan Website</title>
+<meta name="description" content="Jasa pembuatan website profesional: landing page, company profile, toko online, aplikasi web, dan sistem informasi.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DikxaVirusz | Web Development Agency">
+<meta property="og:description" content="Digital experiences that move your business forward.">
+<link rel="icon" href="logo.png" type="image/favicon+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<header id="nav">
+  <a class="logo" href="#home">DKVWeb Development</a>
+  <nav id="menu" aria-label="Utama">
+    <a href="#home">Home</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="btn ghost wa" data-wa target="_blank" rel="noopener"><i data-lucide="message-circle"></i><span>WhatsApp</span></a>
+  <button id="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="menu"><i data-lucide="menu"></i></button>
+</header>
+
+<main>
+<section id="home" class="wrap hero">
+  <div class="reveal">
+    <p class="kicker">Digital web solutions</p>
+    <h1>Building digital experiences that move your business forward.</h1>
+    <p class="lead">Kami merancang dan membangun website yang cepat, rapi, dan sesuai tujuan bisnis Anda.</p>
+    <p class="actions"><a class="btn" href="#services">Explore Services <i data-lucide="arrow-down"></i></a><a class="link" href="#contact">Let’s Discuss</a></p>
+  </div>
+  <div class="stage reveal" id="stage">
+  <img
+    src="https://cdn.phototourl.com/anon/2026-12-11-6ab39918-a4bf-452f-a091-4b28f08f4c6b.jpg"
+    alt="Website Preview"
+    loading="eager"
+  >
+</div>
+</section>
+
+<section id="services" class="services">
+  <div class="wrap">
+    <div class="head reveal"><h2>Website solutions for every business need.</h2>
+    <p>From simple landing pages to advanced digital platforms, we build solutions tailored to your goals.</p></div>
+    <div class="svc" id="svc"></div>
+  </div>
+</section>
+
+<section id="about" class="wrap about">
+  <div class="reveal sticky"><h2>Why choose us</h2><p>Setiap keputusan desain dan teknis dibuat untuk kebutuhan nyata pengguna Anda.</p></div>
+  <ul id="why"></ul>
+</section>
+
+<section id="portfolio" class="wrap">
+  <div class="head reveal"><h2>Selected concepts</h2><p>Contoh konsep desain, bukan proyek klien.</p></div>
+  <div class="work" id="work"></div>
+</section>
+
+<section class="process">
+  <div class="wrap"><h2 class="reveal">How we work</h2><ol id="steps"></ol></div>
+</section>
+
+<section id="contact" class="wrap contact">
+  <div class="reveal"><h2>Let’s build something great together.</h2><p>Tell us about your project and let’s discuss the right digital solution for your business.</p></div>
+  <form id="form" class="reveal" novalidate>
+    <label for="email">Email address</label>
+    <input id="email" name="email" type="email" autocomplete="email" maxlength="120" required placeholder="nama@perusahaan.com">
+    <label for="whatsapp">WhatsApp number</label>
+    <input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" maxlength="20" required placeholder="0812 3456 7890">
+    <span class="lbl" id="catLabel">Service category</span>
+    <div class="select">
+      <button type="button" id="catBtn" aria-haspopup="true" aria-expanded="false" aria-describedby="catLabel"><span>Pilih layanan</span><i data-lucide="chevron-down"></i></button>
+      <ul id="catList" aria-labelledby="catLabel"></ul>
+    </div>
+    <label for="description">Project description</label>
+    <textarea id="description" name="description" rows="5" minlength="20" maxlength="2000" required placeholder="Ceritakan bisnis Anda, tujuan website, fitur yang dibutuhkan, dan target waktu."></textarea>
+    <input class="trap" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn" id="send">Send inquiry</button>
+    <p id="status" role="status" aria-live="polite"></p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><a class="logo" href="#home">DikxaVirusz</a><p>Studio pengembangan website untuk bisnis dan personal.</p></div>
+    <div><h3>Navigation</h3><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+    <div><h3>Services</h3><a href="#services">Landing Page</a><a href="#services">Company Profile</a><a href="#services">E-Commerce</a><a href="#services">Web Application</a></div>
+    <div><h3>Contact</h3><a data-wa target="_blank" rel="noopener">WhatsApp</a><a id="mail">Email</a><p class="social"><a data-social="instagram" aria-label="Instagram"><i data-lucide="instagram"></i></a><a data-social="facebook" aria-label="Facebook"><i data-lucide="facebook"></i></a><a data-social="linkedin" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a></p></div>
+  </div>
+  <p class="wrap copy">© <span id="year"></span> DikxaVirusz. All rights reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
